@@ -44,12 +44,7 @@ h1 {
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  /* box-decoration-break: slice; */
-  /* background-attachment: fixed; */
-  /* width: 200px; */
-  /* height: inherit; */
-  /* min-height: 40px;
-    min-width: 130px; */
+
 }
 /* Main Heading  */
 #home h1 {
