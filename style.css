@@ -542,7 +542,23 @@ img {
     line-height: 1.7;
     padding-left: 15px;
   }
+  .about-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
 
+  .about-image {
+    order: -1;              /* picture goes ABOVE the text */
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .about-image img {
+    display: block;
+    width: 200px;
+    height: 200px;
+  }
   #certificates {
     padding: 45px 6%;
   }
